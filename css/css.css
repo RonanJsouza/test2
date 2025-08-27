@@ -1,0 +1,288 @@
+.bg-color {
+    background-color: #00824d;
+}
+
+.navbar img {
+    width: 75px;
+}
+
+.navbar-nav .nav-link {
+    color: white;
+    font-weight: bolder;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:hover {
+    color: rgb(14, 186, 91);
+}
+
+.dropdown img {
+    width: 25px;
+}
+
+.dropdown-menu.show {
+    display: block;
+    left: -100px;
+}
+
+#top {
+    text-align: center;
+    font-weight: bolder;
+    font-size: 25pt;
+    color: #00824d;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.mapa-titulo {
+    font-style: normal;
+    position: absolute;
+    color: #00824d;
+    left: 680px;
+    bottom: -185px;
+    font-size: 25pt;
+}
+
+.mapa-texto {
+    position: absolute;
+    color: #00824d;
+    left: 697px;
+    bottom: -135px;
+    font-size: 20pt;
+    font-style: normal;
+}
+
+
+.iframe-loja {
+    position: absolute;
+    left: 10px;
+    bottom: -632px;
+}
+
+.imagem-loja {
+    position: absolute;
+    left: 850px;
+    bottom: -628px;
+    width: 811px;
+    height: 456px;
+}
+
+.texto-loja {
+    position: absolute;
+    right: 460px;
+    bottom: -580px;
+    color: white;
+    font-weight: bolder;
+    font-size: 15pt;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #000;
+
+}
+
+.dog-rodape {
+    position: absolute;
+    bottom: -344px;
+    right: 342px;
+    width: 160px;
+}
+
+.texto-loja:hover {
+    -moz-transform: scale(1.1);
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+}
+
+#bottom {
+    margin-top: 40px;
+    margin-bottom: 0px;
+}
+
+#bottom img {
+    position: absolute;
+    width: 100%;
+    height: 100px;
+    bottom: -100%;
+    right: 0%;
+}
+
+#bottom p {
+    position: absolute;
+    bottom: -885px;
+    font-weight: bolder;
+}
+
+#bottom a {
+    text-decoration: none;
+    color: #000;
+}
+
+.bottom-text-1 {
+    left: 305px;
+
+}
+
+.bottom-text-2 {
+    left: 755px;
+}
+
+.col-md-4 {
+    flex: 0 0 auto;
+    width: 49.333333%;
+}
+
+.linha-form {
+    margin: 10px;
+
+}
+
+.linha-form label {
+    text-align: right;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.form-control1 {
+    width: 155%;
+    border: 1px solid #ced4da;
+    border-radius: 0.375rem;
+    padding: 0.375rem 0.75rem;
+}
+
+#textarea.form-control {
+    height: 170px;
+    width: 375px;
+}
+
+.agendamento-img-1 {
+    position: absolute;
+    bottom: 286px;
+    right: 1177px;
+}
+
+.agendamento-img-2 {
+    position: absolute;
+    bottom: 407px;
+    right: 465px;
+    width: 242px;
+}
+
+#textarea {
+    resize: none;
+}
+
+
+#especialidades {
+    margin-top: 70px;
+    float: left;
+}
+
+#especialidades article img {
+    width: 200px;
+}
+
+#especialidades article img:hover,
+.diferente img:hover {
+
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    transform: scale(1.2);
+
+}
+
+#especialidades article {
+    float: left;
+    margin-left: 120px;
+    text-align: center;
+    color: #00824d;
+    font-size: 20pt;
+    -webkit-text-stroke-width: 1px;
+    margin-bottom: 100px;
+
+}
+
+.diferente {
+    -webkit-text-stroke-width: 1px;
+    font-size: 15pt !important;
+}
+
+.diferente img {
+    width: 170px !important;
+}
+
+.especialidadestopo h1 {
+    color: #00824d;
+    text-align: center;
+}
+
+.especialidadestopo p {
+    margin-top: 20px;
+    color: grey;
+    font-family: sans-serif;
+    font-size: 25px;
+    right: 20px;
+}
+
+.ultimas-blog-header {
+    width: 600px;
+    right: 382px;
+    margin-top: 160px;
+}
+
+.blog-titulo {
+    text-align: center;
+    color: #00824d;
+    font-size: 15pt;
+}
+
+.blog-descricao {
+    text-align: center;
+    font-size: 20pt;
+    color: #00824d;
+}
+
+.imagem-especialidades img {
+    position: absolute;
+    bottom: -805px;
+    width: 600px;
+    right: 475px;
+}
+
+.ultimas-blog-content {
+    position: absolute;
+    margin-top: -150px;
+    float: left;
+    right: 225px;
+}
+
+.ultimas-blog-content article {
+    margin-top: 150px;
+    float: left;
+    text-align: center;
+    color: #00824d;
+    font-size: 20pt;
+    -webkit-text-stroke-width: 1px;
+
+}
+
+.ultimas-blog-content img {
+    height: 225px;
+    width: 325px;
+    margin: 25px;
+    border-radius: 10px;
+}
+
+.ultimas-blog-content a {
+    font-size: 20px;
+    text-decoration: none;
+    color: #0b5b3b;
+}
+
+.ultimas-blog-content img:hover {
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    transform: scale(1.2);
+
+}
